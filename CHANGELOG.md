@@ -2,9 +2,11 @@
 
 ## Unreleased
 
+## [7.0.0] 2026-12-04
+
 - **Breaking**: Minimum supported Node.js version is now 22, as required by `njre` v4
 - Upgrade `njre` to v4.0.0
-- Upgrade dependencies
+- Upgrade dependencies, including the `cross-spawn` dev dependency to fix known vulnerabilities
 
 ## [6.1.0] 2026-10-31
 
