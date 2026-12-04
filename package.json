@@ -37,7 +37,7 @@
   },
   "homepage": "https://github.com/nvuillam/node-java-caller#readme",
   "dependencies": {
-    "njre": "^3.0.1",
+    "njre": "^4.0.0",
     "semver": "^7.5.4"
   },
   "devDependencies": {
@@ -58,7 +58,7 @@
     "serialize-javascript": "^7.1.3"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=22.0.0"
   },
   "mocha": {
     "require": [
