@@ -50,7 +50,7 @@
     "typescript": "^7.0.0"
   },
   "overrides": {
-    "brace-expansion": "^5.1.4",
+    "brace-expansion": "^5.1.5",
     "diff": "^9.0.0",
     "glob": "^15.0.5",
     "js-yaml": "^5.6.0",
