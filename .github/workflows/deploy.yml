@@ -45,8 +45,9 @@ jobs:
           BETAID=$(date '+%Y%m%d%H%M')
           npm version prerelease --preid="beta${BETAID}"
         shell: bash
-      - name: Publish beta package
-        run: npm publish --tag beta --provenance
+      - name: Stage beta package
+        # Staged on npm: the version is public only once a maintainer approves it with 2FA, in "Staged Packages" on the npm website
+        run: npm stage publish --tag beta --provenance
 
   deploy_release:
     name: Deploy to NPM (release)
@@ -70,5 +71,6 @@ jobs:
       - run: |
           git config --global user.name nvuillam
           git config --global user.email nicolas.vuillamy@gmail.com
-      - name: Publish release package
-        run: npm publish --provenance
+      - name: Stage release package
+        # Staged on npm: the version is public only once a maintainer approves it with 2FA, in "Staged Packages" on the npm website
+        run: npm stage publish --provenance

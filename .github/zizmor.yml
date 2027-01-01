@@ -8,4 +8,4 @@ rules:
       # Publish integrity is guaranteed by npm provenance (--provenance) using
       # OIDC (id-token: write), independent of any dependency cache.
       - deploy.yml:34
-      - deploy.yml:64
+      - deploy.yml:65
